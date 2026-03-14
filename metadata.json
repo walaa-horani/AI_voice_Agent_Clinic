@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Health",
+  "description": "Modern medical clinic website with AI-powered voice and chat assistants for patient care and scheduling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
